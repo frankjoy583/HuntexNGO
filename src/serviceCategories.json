@@ -1,0 +1,81 @@
+{
+  "electrician": {
+    "title": "Electrician",
+    "services": [
+      "Wiring Installation",
+      "Lighting Installation",
+      "Circuit Breaker Services",
+      "Generator Installation",
+      "Home Automation",
+      "Electrical Inspections",
+      "Emergency Services"
+    ],
+    "licenseLabel": "Electrician License Number",
+    "licensePlaceholder": "ELEC-12345"
+  },
+  "plumber": {
+    "title": "Plumber",
+    "services": [
+      "Leak Repair",
+      "Pipe Installation",
+      "Drain Cleaning",
+      "Bathroom Plumbing",
+      "Water Heater",
+      "Sewer Line",
+      "Fixture Installation",
+      "Emergency Services"
+    ],
+    "licenseLabel": "Plumbing License Number",
+    "licensePlaceholder": "PLMB-12345"
+  },
+  "carpenter": {
+    "title": "Carpenter",
+    "services": [
+      "Furniture Making",
+      "Cabinet Installation",
+      "Door Installation",
+      "Wood Flooring",
+      "Deck Building",
+      "Trim Work",
+      "Custom Woodwork",
+      "Structural Framing"
+    ],
+    "licenseLabel": "Carpentry License Number",
+    "licensePlaceholder": "CARP-12345"
+  },
+  "cleaning": {
+    "title": "Cleaning",
+    "services": [
+      
+      "Dusting all surfaces",
+          "Vacuuming & mopping",
+          "Bathroom sanitization",
+          "Kitchen deep clean",
+          "Trash removal",
+      "Everything in Standard",
+          "Inside appliances",
+          "Window sills & tracks",
+          "Baseboard cleaning",
+          "Grout scrubbing"
+    ],
+    "licenseLabel": "Cleaning License Number",
+    "licensePlaceholder": "CLN-12345"
+  },
+  "labor": {
+    "title": "Labor",
+    "services": [
+      "Furniture moving",
+          "Box transport",
+          "Loading/unloading",
+          "Heavy lifting",
+          "Disassembly/reassembly",
+          "Lawn mowing",
+          "Weed removal",
+          "Leaf raking",
+          "Hedge trimming",
+          "Debris cleanup"
+    ],
+    "licenseLabel": "Labor License Number",
+    "licensePlaceholder": "LAB-12345"
+  }
+}
